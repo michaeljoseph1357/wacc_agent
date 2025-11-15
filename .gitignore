@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Data files (keep structure, ignore actual data)
+data/weo/*.xls
+data/weo/*.csv
+!data/weo/.gitkeep
+
+# Downloaded WEO files (temporary)
+weo_*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
